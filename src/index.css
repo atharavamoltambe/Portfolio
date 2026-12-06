@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-editorial: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #06101f;
+    color: #eaf0fa;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #06101f;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+/* Intentional subtle navy grid used ONLY inside architecture diagram frames */
+.diagram-grid {
+  background-image:
+    linear-gradient(to right, rgba(125, 168, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(125, 168, 255, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
