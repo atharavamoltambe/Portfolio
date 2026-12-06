@@ -16,7 +16,7 @@ export default function Music() {
           </p>
         </div>
 
-        <div className="space-y-5 text-base leading-relaxed text-[#EAF0FA] md:col-span-8 sm:text-lg">
+        <div className="space-y-5 text-lg leading-relaxed text-[#EAF0FA] md:col-span-8">
           <p>
             Away from software and terminals, I play the harmonium and study Hindustani classical
             music.

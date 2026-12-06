@@ -11,7 +11,7 @@ export default function Hero() {
       <div className="mx-auto grid max-w-5xl items-center gap-12 px-6 md:grid-cols-12 md:gap-10">
         {/* Left: Editorial introduction */}
         <div className="md:col-span-7">
-          <p className="font-mono text-sm tracking-wide text-[#7DA8FF]">
+          <p className="font-mono text-base tracking-wide text-[#7DA8FF] sm:text-sm">
             {siteConfig.metaLine}
           </p>
 
@@ -26,14 +26,14 @@ export default function Hero() {
             className="font-editorial mt-4 text-4xl font-medium leading-[1.12] tracking-tight text-[#EAF0FA] sm:text-5xl lg:text-[3.35rem]"
           />
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-[#9BAEC9] sm:text-lg">
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#9BAEC9]">
             {siteConfig.supportingCopy}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-6">
             <a
               href="#projects"
-              className="group inline-flex items-center gap-2 rounded-md bg-[#7DA8FF] px-5 py-2.5 text-sm font-medium text-[#06101F] transition-colors duration-150 hover:bg-[#9BBFFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7DA8FF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#06101F]"
+              className="group inline-flex items-center gap-2 rounded-md bg-[#7DA8FF] px-5 py-2.5 text-base font-medium text-[#06101F] transition-colors duration-150 hover:bg-[#9BBFFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7DA8FF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#06101F] sm:text-sm"
             >
               View projects
               <ArrowRight className="h-4 w-4 transition-transform duration-150 group-hover:translate-x-0.5" />
@@ -41,7 +41,7 @@ export default function Hero() {
 
             <a
               href="#contact"
-              className="border-b border-[#1B3760] pb-0.5 text-sm font-medium text-[#EAF0FA] transition-colors duration-150 hover:border-[#7DA8FF] hover:text-[#7DA8FF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7DA8FF]"
+              className="border-b border-[#1B3760] pb-0.5 text-base font-medium text-[#EAF0FA] transition-colors duration-150 hover:border-[#7DA8FF] hover:text-[#7DA8FF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7DA8FF] sm:text-sm"
             >
               Contact me
             </a>

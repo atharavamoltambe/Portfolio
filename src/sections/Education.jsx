@@ -38,13 +38,13 @@ export default function Education() {
                     className="absolute -left-[29px] top-1.5 h-3 w-3 rounded-full border-2 border-[#7DA8FF] bg-[#06101F]"
                   />
 
-                  <p className="font-mono text-sm font-bold tracking-wide text-[#7DA8FF]">
+                  <p className="font-mono text-base font-bold tracking-wide text-[#7DA8FF] sm:text-sm">
                     {entry.period}
                   </p>
                   <h3 className="font-editorial mt-2 text-2xl font-semibold text-[#EAF0FA] sm:text-3xl">
                     {entry.degree}
                   </h3>
-                  <p className="mt-1.5 text-base font-medium text-[#9BAEC9] sm:text-lg">
+                  <p className="mt-1.5 text-lg font-medium text-[#9BAEC9]">
                     {entry.institution}
                   </p>
                 </article>

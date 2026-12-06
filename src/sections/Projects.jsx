@@ -38,7 +38,7 @@ function ProjectLinks({ project }) {
 
 function ProjectMeta({ project }) {
   return (
-    <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#1B3760] pt-4 font-mono text-sm text-[#EAF0FA]">
+    <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#1B3760] pt-4 font-mono text-[15px] text-[#EAF0FA] sm:text-sm">
       <span>{project.technologies.join(" · ")}</span>
     </div>
   );
@@ -75,31 +75,31 @@ export default function Projects() {
                   <h3 className="font-editorial text-3xl font-semibold text-[#EAF0FA] sm:text-4xl">
                     {project.title}
                   </h3>
-                  <p className="mt-1.5 text-base font-semibold text-[#9BAEC9]">
+                  <p className="mt-1.5 text-lg font-semibold text-[#9BAEC9] sm:text-base">
                     {project.tagline}
                   </p>
 
-                  <dl className="mt-6 space-y-5 text-base leading-relaxed text-[#EAF0FA]">
+                  <dl className="mt-6 space-y-5 text-[17px] leading-relaxed text-[#EAF0FA] sm:text-base">
                     <div>
-                      <dt className="font-sans text-[15px] font-bold tracking-wide text-[#5A9CFF]">
+                      <dt className="font-sans text-base font-bold tracking-wide text-[#5A9CFF] sm:text-[15px]">
                         Problem
                       </dt>
                       <dd className="mt-1">{project.problem}</dd>
                     </div>
                     <div>
-                      <dt className="font-sans text-[15px] font-bold tracking-wide text-[#5A9CFF]">
+                      <dt className="font-sans text-base font-bold tracking-wide text-[#5A9CFF] sm:text-[15px]">
                         My contribution
                       </dt>
                       <dd className="mt-1">{project.contribution}</dd>
                     </div>
                     <div>
-                      <dt className="font-sans text-[15px] font-bold tracking-wide text-[#5A9CFF]">
+                      <dt className="font-sans text-base font-bold tracking-wide text-[#5A9CFF] sm:text-[15px]">
                         Implementation
                       </dt>
                       <dd className="mt-1">{project.implementation}</dd>
                     </div>
                     <div>
-                      <dt className="font-sans text-[15px] font-bold tracking-wide text-[#5A9CFF]">
+                      <dt className="font-sans text-base font-bold tracking-wide text-[#5A9CFF] sm:text-[15px]">
                         Lessons learned
                       </dt>
                       <dd className="mt-1">{project.lessonsLearned}</dd>
