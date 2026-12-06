@@ -1,6 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { GitHubIcon } from "../components/BrandIcons";
 import ProjectDiagram from "../components/ProjectDiagram";
+import FadeContent from "../components/reactbits/FadeContent";
 import GlareHover from "../components/reactbits/GlareHover";
 import { projects } from "../data/projects";
 
@@ -111,25 +112,27 @@ export default function Projects() {
 
                 <div className="lg:col-span-5 lg:self-center">
                   {project.image ? (
-                    <div className="relative lg:w-[120%] xl:w-[132%]">
-                      <div className="transition-transform duration-500 ease-out lg:[transform:perspective(1200px)_rotateY(-7deg)_rotateX(3deg)_rotate(-1deg)] lg:hover:[transform:perspective(1200px)_rotateY(0deg)_rotateX(0deg)_rotate(0deg)] motion-reduce:![transform:none]">
-                        <GlareHover
-                          glareColor="#7DA8FF"
-                          glareOpacity={0.12}
-                          glareAngle={-35}
-                          glareSize={220}
-                          transitionDuration={650}
-                          className="rounded-xl border border-[#1B3760] bg-[#0A1930] p-1.5 shadow-2xl shadow-[#020712]/90"
-                        >
-                          <img
-                            src={project.image}
-                            alt={project.imageAlt || project.title}
-                            className="w-full rounded-lg border border-[#1B3760]/60 object-cover"
-                            loading="lazy"
-                          />
-                        </GlareHover>
+                    <FadeContent duration={550}>
+                      <div className="relative lg:w-[120%] xl:w-[132%]">
+                        <div className="transition-transform duration-500 ease-out [transform:perspective(1000px)_rotateY(-4deg)_rotateX(2deg)_rotate(-0.8deg)] hover:[transform:perspective(1200px)_rotateY(0deg)_rotateX(0deg)_rotate(0deg)] active:[transform:perspective(1200px)_rotateY(0deg)_rotateX(0deg)_rotate(0deg)] lg:[transform:perspective(1200px)_rotateY(-7deg)_rotateX(3deg)_rotate(-1deg)] motion-reduce:![transform:none]">
+                          <GlareHover
+                            glareColor="#7DA8FF"
+                            glareOpacity={0.12}
+                            glareAngle={-35}
+                            glareSize={220}
+                            transitionDuration={650}
+                            className="rounded-xl border border-[#1B3760] bg-[#0A1930] p-1.5 shadow-2xl shadow-[#020712]/90"
+                          >
+                            <img
+                              src={project.image}
+                              alt={project.imageAlt || project.title}
+                              className="w-full rounded-lg border border-[#1B3760]/60 object-cover"
+                              loading="lazy"
+                            />
+                          </GlareHover>
+                        </div>
                       </div>
-                    </div>
+                    </FadeContent>
                   ) : (
                     <div className="lg:w-[112%] xl:w-[120%]">
                       <ProjectDiagram nodes={project.nodes} />

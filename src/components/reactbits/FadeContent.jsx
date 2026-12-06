@@ -10,7 +10,7 @@ export default function FadeContent({
   duration = 550,
   easing = "cubic-bezier(0.22, 1, 0.36, 1)",
   delay = 0,
-  threshold = 0.12,
+  threshold = 0.05,
   initialOpacity = 0,
   className = "",
 }) {

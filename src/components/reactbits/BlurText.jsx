@@ -10,7 +10,7 @@ export default function BlurText({
   stepDuration = 0.4,
   blur = 6,
   direction = "bottom",
-  threshold = 0.15,
+  threshold = 0.05,
   className = "",
   as: Tag = "p",
 }) {

@@ -35,7 +35,7 @@ export default function GlareHover({
       {children}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 hidden motion-reduce:hidden sm:block"
+        className="pointer-events-none absolute inset-0 block motion-reduce:hidden"
         style={{
           background: `linear-gradient(${glareAngle}deg, transparent 30%, ${rgba} 50%, transparent 70%)`,
           backgroundSize: `${glareSize}% ${glareSize}%`,
